@@ -27,6 +27,10 @@ https://t.me/androidryukimods/1612
 
 ## Download Links and Changelog
 
+v4.0 https://github.com/reiryuki/Dolby-Atmos-OnePlus-9-Pro-Magisk-Module
+- Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
+- Fix sepolicy denials in Android 17
+
 v3.9-R https://move2link.co/0435254
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
 - Prepare /storage/emulated/"$UID"/Android/data/$PKG/ directories
@@ -66,11 +70,6 @@ v3.2
 - Tidy up aml.sh
 - Exclude \*audio\*effects\*haptic\*.xml
 
-v3.1
-- Fix ZN7android8String16aSEOS0 function not found in some ROMs
-- Add libutils.so as system_support
-- Abort installation if fail to mount mirror system
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -91,6 +90,7 @@ Possibility of bootloop or even softbrick or a service failure on Read-Only ROM 
 
 ## Optionals
 - https://t.me/ryukinotes/8
+- https://t.me/ryukinotes/101
 - Global: https://t.me/ryukinotes/35
 - Stream: https://t.me/ryukinotes/52
 
@@ -105,9 +105,9 @@ Possibility of bootloop or even softbrick or a service failure on Read-Only ROM 
 
 ## Credits and Contributors
 - @HuskyDG
+- @HELLBOY017
 - https://t.me/viperatmos
 - https://t.me/androidryukimodsdiscussions
-- @HELLBOY017
 - https://t.me/androidappsportdevelopment
 
 ## Sponsors and Donation
